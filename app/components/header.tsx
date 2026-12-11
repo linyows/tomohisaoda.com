@@ -4,27 +4,27 @@ import Link from "next/link";
 import type React from "react";
 import { type MutableRefObject, useEffect, useRef, useState } from "react";
 
+const useOnClickOutside = (
+  ref: MutableRefObject<HTMLElement | null>,
+  handler: (event: MouseEvent) => void,
+) => {
+  useEffect(() => {
+    const listener = (event: MouseEvent) => {
+      const el = ref?.current;
+      if (!el || el.contains(event.target as Node)) {
+        return;
+      }
+      handler(event);
+    };
+    document.addEventListener("mousedown", listener);
+    return () => {
+      document.removeEventListener("mousedown", listener);
+    };
+  }, [ref, handler]);
+};
+
 const Header: React.FC = () => {
   const [open, setOpen] = useState(false);
-
-  const useOnClickOutside = (
-    ref: MutableRefObject<HTMLElement | null>,
-    handler: (event: MouseEvent) => void,
-  ) => {
-    useEffect(() => {
-      const listener = (event: MouseEvent) => {
-        const el = ref?.current;
-        if (!el || el.contains(event.target as Node)) {
-          return;
-        }
-        handler(event);
-      };
-      document.addEventListener("mousedown", listener);
-      return () => {
-        document.removeEventListener("mousedown", listener);
-      };
-    }, [ref, handler]);
-  };
 
   const node = useRef<HTMLDivElement | null>(null);
   useOnClickOutside(node, () => setOpen(false));

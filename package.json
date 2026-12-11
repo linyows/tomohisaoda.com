@@ -15,26 +15,26 @@
     "clean": "rm -rf .cache public/images && mkdir .cache && mkdir public/images"
   },
   "dependencies": {
-    "@notionhq/client": "^5.26.0",
+    "@notionhq/client": "^5.35.0",
     "cdate": "^0.0.7",
-    "chart.js": "^4.5.1",
+    "chart.js": "^4.6.3",
     "feed": "^6.0.0",
-    "next": "^16.3.5",
+    "next": "^16.5.1",
     "normalize.css": "^8.0.1",
-    "react": "^19.3.0",
+    "react": "^19.3.1",
     "react-chartjs-2": "^5.3.1",
-    "react-dom": "^19.3.0",
+    "react-dom": "^19.3.1",
     "react-infinite-scroll-component": "^7.2.1",
     "react-loader-spinner": "^8.0.2",
-    "rotion": "^4.0.0"
+    "rotion": "^4.0.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.14",
-    "@types/node": "^26.6.2",
-    "@types/react": "^19.3.0",
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
     "next-sitemap": "^4.2.3",
     "satori": "^0.29.1",
-    "sharp": "^0.35.4",
+    "sharp": "^0.35.6",
     "twemoji": "^14.0.2",
     "typescript": "^7.0.2"
   },
