@@ -53,26 +53,27 @@
   --color-primary-dark: #0086e0;
   --color-text: #2e353f;
   --color-text-light: #4f5969;
+  --color-text-muted: #4b5751;
   --color-heading: #363310;
   --color-heading-black: black;
   --color-accent: #9eafa7;
-  --color-surface: #b6c5be;
-  --color-surface-hover: #aebdb6;
-  --color-surface-sunken: #a9b8b1;
-  --color-surface-pressed: #9eafa7;
-  --color-shadow-dark: #9ca9a3;
-  --color-shadow-light: #ccd6d2;
+  --color-surface: #d3dcd7;
+  --color-surface-hover: #c9d4ce;
+  --color-surface-sunken: #c4d0c9;
+  --color-surface-pressed: #b9c7bf;
+  --color-shadow-dark: #b2beb8;
+  --color-shadow-light: #eff3f1;
   --color-highlight: rgba(255, 255, 255, 0.4);
 
   /* ROTION OVERRIDE */
   --rotion-font-family: var(--fontFamily-sans);
   --rotion-border-color: rgba(180, 180, 180, 0.8);
   --rotion-dark-border-color: rgba(100, 100, 100, 0.8);
-  --rotion-secondary-text: rgb(110, 110, 110);
-  --rotion-dark-primary-text: #e4c0bc;
-  --rotion-dark-secondary-text: rgb(180, 180, 180);
-  --rotion-tertiary-text: rgb(130, 130, 130);
-  --rotion-dark-tertiary-text: rgb(130, 130, 130);
+  --rotion-secondary-text: var(--color-text-muted);
+  --rotion-dark-primary-text: #ebe0dc;
+  --rotion-dark-secondary-text: var(--color-text-muted);
+  --rotion-tertiary-text: var(--color-text-muted);
+  --rotion-dark-tertiary-text: var(--color-text-muted);
   --rotion-annot-bg-default: rgba(255, 255, 255, 0.7);
 
   --rotion-dark-table-border: 1px solid rgba(250, 250, 250, 0.1);
@@ -302,7 +303,7 @@ a:focus {
   padding: var(--spacing-2) var(--spacing-8) var(--spacing-3);
   border-radius: 30px;
   font-family: var(--fontFamily-sans);
-  color: rgba(45, 55, 50, 0.6);
+  color: var(--color-text-muted);
   text-shadow: 0 1px var(--color-highlight);
   background: var(--color-surface-sunken);
   border: none;
@@ -315,7 +316,7 @@ a:focus {
   display: inline-block;
   padding: var(--spacing-1) var(--spacing-4);
   background: var(--color-surface-sunken);
-  color: rgba(0, 0, 0, 0.6);
+  color: var(--color-text-muted);
   border-radius: 30px;
 }
 
@@ -343,7 +344,7 @@ a:focus {
   padding: var(--spacing-3) 0 var(--spacing-10);
   display: grid;
   grid-template: auto / 10rem 1fr;
-  color: #555;
+  color: var(--color-text-muted);
 }
 .dl dt {
   grid-column: 1;
@@ -378,7 +379,7 @@ a:focus {
 .page-list-header {
   margin-top: var(--spacing-20);
   margin-bottom: var(--spacing-5);
-  color: rgba(45, 55, 50, 0.6);
+  color: var(--color-text-muted);
   text-shadow: 0 1px var(--color-highlight);
 }
 .page-list-header h1 {
@@ -425,7 +426,7 @@ a:focus {
   cursor: pointer;
 }
 .page-list .no-content {
-  color: #aaa;
+  color: var(--color-text-muted);
   margin: 0;
 }
 
@@ -443,7 +444,7 @@ a:focus {
   text-align: right;
   margin-top: var(--spacing-20);
   padding-top: var(--spacing-12);
-  color: #bbb;
+  color: var(--color-text-muted);
   white-space: nowrap;
 }
 .page-detail .post-title {
@@ -465,7 +466,7 @@ a:focus {
   padding: var(--spacing-1) var(--spacing-4);
   background: var(--color-surface-sunken);
   border-radius: 30px;
-  color: #666;
+  color: var(--color-text-muted);
   margin: 0 0 var(--spacing-2) var(--spacing-1);
   white-space: nowrap;
 }
@@ -608,7 +609,7 @@ a:focus {
   border-radius: 3px;
 }
 .recent-project .rotion-list-column1 span {
-  color: rgba(100, 100, 100, 0.5);
+  color: var(--color-text-muted);
 }
 
 .post-body .rotion-text-p {
@@ -678,7 +679,7 @@ a:focus {
   font-family: var(--fontFamily-sans);
   margin-top: var(--spacing-10);
   padding-top: 3px;
-  opacity: 0.5;
+  color: var(--color-text-muted);
 }
 .form-body {
   margin-top: var(--spacing-8);
@@ -763,7 +764,7 @@ a:focus {
   display: block;
   margin: 0;
   padding: var(--spacing-2) var(--spacing-5) var(--spacing-3);
-  color: rgba(45, 55, 50, 0.6);
+  color: var(--color-text-muted);
   text-shadow: 0 1px var(--color-highlight);
   border-radius: 30px;
 }
@@ -847,7 +848,7 @@ a:focus {
     padding: var(--spacing-10);
     margin: 0;
     transition: color 0.3s linear;
-    color: #555;
+    color: var(--color-text-muted);
   }
 }
 @media (max-width: 480px) {
@@ -877,11 +878,11 @@ a:focus {
 /* FOOTER */
 .footer {
   margin-top: var(--spacing-5);
-  color: rgba(45, 55, 50, 0.6);
+  color: var(--color-text-muted);
   text-shadow: 0 1px var(--color-highlight);
 }
 .footer a {
-  color: rgba(50, 50, 50, 0.5);
+  color: var(--color-text-muted);
   text-decoration: none;
   border-bottom: 1px solid rgba(50, 50, 50, 0.1);
 }
@@ -909,28 +910,28 @@ a:focus {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-accent: #7a3336;
+    --color-accent: #6b4648;
     --color-heading: #b6c5be;
-    --color-surface: #5d1c1e;
-    --color-surface-hover: #6a2325;
-    --color-surface-sunken: #4e1719;
-    --color-surface-pressed: #451417;
-    --color-shadow-dark: #431416;
-    --color-shadow-light: #703739;
+    --color-primary-dark: #6bb8f2;
+    --color-text-light: #cdbab6;
+    --color-text-muted: #cdbab6;
+    --color-surface: #351d1e;
+    --color-surface-hover: #412627;
+    --color-surface-sunken: #2a1617;
+    --color-surface-pressed: #221112;
+    --color-shadow-dark: #241213;
+    --color-shadow-light: #472c2d;
     --color-highlight: rgba(0, 0, 0, 0.4);
   }
   html {
     color-scheme: dark;
   }
   body {
-    color: #e4c0bc;
+    color: #ebe0dc;
     background: var(--color-surface);
   }
   a {
     color: var(--color-primary-dark);
-  }
-  .dl {
-    color: #bfa3a3;
   }
   input,
   textarea {
@@ -946,19 +947,14 @@ a:focus {
   }
 
   .flat-button {
-    color: #c7aaaa;
     text-shadow: 0 -1px rgba(0, 0, 0, 0.5);
   }
   .flat-button:hover {
     border-color: #eee;
     color: #eee;
   }
-  .flat-button-light {
-    color: rgba(255, 255, 255, 0.5);
-  }
 
   .global-nav a {
-    color: #c7aaaa;
     text-shadow: 0 -1px rgba(0, 0, 0, 0.5);
   }
 
@@ -968,25 +964,8 @@ a:focus {
   .burger-nav {
     background: rgba(40, 10, 11, 0.4);
   }
-  .burger-nav a {
-    color: #c7aaaa;
-  }
-
-  .page-list .post-date-inner,
-  .page-detail .post-tags span,
-  .page-detail .post-meta-inner {
-    color: #c7aaaa;
-  }
-  .page-detail .post-meta {
-    color: #a08585;
-  }
-
-  .recent-project .rotion-list-column1 span {
-    color: rgba(230, 200, 200, 0.5);
-  }
 
   .page-list-header {
-    color: rgba(250, 240, 240, 0.6);
     text-shadow: 0 -1px #2c0d0e;
   }
   /* Page titles sit on their own, away from the body text. The class is
@@ -1001,11 +980,9 @@ a:focus {
   }
 
   .footer {
-    color: rgba(250, 240, 240, 0.6);
     text-shadow: 0 -1px #2c0d0e;
   }
   .footer a {
-    color: rgba(250, 240, 240, 0.6);
     border-bottom: 1px solid rgba(220, 180, 180, 0.4);
   }
 }
