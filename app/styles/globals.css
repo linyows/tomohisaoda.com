@@ -635,6 +635,16 @@ a:focus {
 .blog .post-body .rotion-image img {
   max-width: 600px;
 }
+/* `%%w200%%`, `%%w300%%` or `%%w400%%` in a Notion image caption */
+.post-body .rotion-image-opt-w200 .rotion-image-img {
+  width: min(200px, 100%);
+}
+.post-body .rotion-image-opt-w300 .rotion-image-img {
+  width: min(300px, 100%);
+}
+.post-body .rotion-image-opt-w400 .rotion-image-img {
+  width: min(400px, 100%);
+}
 .post-body .rotion-image-caption {
   margin-top: 1rem;
 }
