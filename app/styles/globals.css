@@ -911,7 +911,7 @@ a:focus {
 @media (prefers-color-scheme: dark) {
   :root {
     --color-accent: #6b4648;
-    --color-heading: #b6c5be;
+    --color-heading: #e4c0bc;
     --color-primary-dark: #6bb8f2;
     --color-text-light: #cdbab6;
     --color-text-muted: #cdbab6;
